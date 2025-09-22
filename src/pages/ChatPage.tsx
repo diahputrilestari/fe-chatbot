@@ -24,7 +24,7 @@ const bardiLogoSvg = `
     <path d="M12 24L17.5 29.5L28 19" stroke="white" strokeWidth="3" fill="none"/>
   </svg>
 `;
-const bardiLogoDataUrl = `../../src/assets/bardi-logo.png`;
+const bardiLogoDataUrl = `@/assets/bardi-logo.png`;
 
 interface Message {
   id: string;
